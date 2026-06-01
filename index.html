@@ -1,0 +1,22 @@
+<h1>Gerador de link para WhatsApp</h1>
+<input type="number" id="numero" placeholder="Digite o número do telefone">
+<button onclick="gerarlink()">Gerar Link</button>
+
+<div id="link"></div>
+
+<script> 
+function gerarlink () {
+let numero = document.getElementById('numero').value;
+let link = document.getElementById('link')
+if (numero.length < 13) {
+    alert("numero inválido, digite o número com o código do país (ex: 5548999999999)")
+}
+link.innerHTML = '<h1>' + "https://wa.me/" + numero + '</h1>';
+}
+
+
+
+
+
+</script>
+
